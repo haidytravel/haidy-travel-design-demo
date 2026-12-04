@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>بورسعيد يومين بليلة | Haidy Travel</title>
+<title>نسخة تجريبية للتصميم | بورسعيد يومين بليلة</title>
 <meta name="description" content="رحلة بورسعيد يومين بليلة، فندق جراند أوتيل 5 نجوم، الانتقالات ذهاب وعودة والبرنامج كامل. من القاهرة والإسكندرية والمنصورة، من 1500 جنيه.">
 <meta property="og:title" content="بورسعيد يومين بليلة | Haidy Travel">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B6E5F'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
@@ -247,9 +247,19 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
   .reveal{opacity:1; transform:none}
   .tagline .w{color:var(--ink)}
 }
+
+/* ---- demo-only patch ---- */
+.demo-banner{position:fixed;top:0;inset-inline:0;z-index:70;background:#101211;color:#fff;font-size:14px;line-height:20px;font-weight:600;text-align:center;padding:12px 16px}
+body{padding-top:52px}
+.nav-wrap{top:64px}
+.hero{padding-top:212px}
+.btn.is-off{background:#9C9A94;color:#fff;cursor:not-allowed;pointer-events:none;border-color:transparent}
+.btn.is-off:hover{background:#9C9A94;transform:none}
+@media (max-width:900px){.hero{padding-top:232px}}
 </style>
 </head>
 <body>
+<div class="demo-banner" role="note">نسخة تجريبية للتصميم فقط، الحجز غير متاح</div>
 <a class="skip" href="#main">تخطي للمحتوى</a>
 
 <div class="nav-wrap">
@@ -261,7 +271,7 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
       <a href="#prices">الأسعار</a>
       <a href="#faq">أسئلة</a>
     </div>
-    <a class="btn sm" href="https://wa.me/201030494082?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%8A%D9%83%20%D9%81%D9%8A%20Haidy%20Travel%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF" target="_blank" rel="noopener">احجز مكانك</a>
+    <span class="btn sm is-off" aria-disabled="true">الحجز غير متاح</span>
   </nav>
 </div>
 
@@ -269,16 +279,14 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="chip"><i></i>الحجز مفتوح · المقاعد محدودة</span>
+      <span class="chip"><i></i>نسخة تجريبية للتصميم</span>
       <h1 class="h1">بورسعيد يومين بليلة، من غير ما تدبّر حاجة</h1>
       <p class="lead">فندق جراند أوتيل 5 نجوم على طرح البحر، الانتقالات ذهاب وعودة، والبرنامج السياحي كامل. التحرك من القاهرة والإسكندرية والمنصورة.</p>
       <div class="cta-row">
-        <a class="btn lg" href="https://wa.me/201030494082?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%8A%D9%83%20%D9%81%D9%8A%20Haidy%20Travel%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF" target="_blank" rel="noopener">احجز مكانك على واتساب</a>
+        <span class="btn lg is-off" aria-disabled="true">الحجز غير متاح</span>
         <a class="textlink" href="#prices">شوف الأسعار</a>
       </div>
       <ul class="proof">
-        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183l119.51-119.52a12,12,0,0,1,17,17Z"/></svg>حوالي 20 مقعد في الرحلة</li>
-        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183l119.51-119.52a12,12,0,0,1,17,17Z"/></svg>عربون نص المبلغ بفودافون كاش</li>
         <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183l119.51-119.52a12,12,0,0,1,17,17Z"/></svg>الحجز مكتوب برسالة فيها كل التفاصيل</li>
       </ul>
     </div>
@@ -294,7 +302,7 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
     <div><b>5 نجوم</b><span>فندق جراند أوتيل</span></div>
     <div><b>3 مدن</b><span>القاهرة، الإسكندرية، المنصورة</span></div>
     <div><b>5:00 ص</b><span>موعد التحرك</span></div>
-    <div><b>50%</b><span>عربون، والباقي في الرحلة</span></div>
+    <div><b>بدون دفع</b><span>النسخة التجريبية مش بتستقبل حجز</span></div>
   </div>
 </section>
 
@@ -312,9 +320,9 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
       <p class="body3">مفيش اتفاق شفهي ولا تفاصيل ضايعة. كل حاجة مكتوبة قبل ما تدفع.</p>
     </div>
     <div class="steps">
-      <div class="step reveal"><span class="n">1</span><h3 class="h4">كلّمنا على واتساب</h3><p>قول عدد الأفراد ومدينة التحرك، وهنأكدلك المتاح والسعر النهائي.</p></div>
-      <div class="step reveal"><span class="n">2</span><h3 class="h4">حوّل العربون</h3><p>نص المبلغ بفودافون كاش على 01030494082، والباقي بيتحصّل أثناء الرحلة.</p></div>
-      <div class="step reveal"><span class="n">3</span><h3 class="h4">ابعت التحويل</h3><p>صورة التحويل ورقمين للتواصل، وهنبعتلك مكان وموعد التحرك بالظبط.</p></div>
+      <div class="step reveal"><span class="n">1</span><h3 class="h4">اختار رحلتك ومدينتك</h3><p>السعر بيتحدد حسب مدينة التحرك ونوع الغرفة وعدد الأفراد.</p></div>
+      <div class="step reveal"><span class="n">2</span><h3 class="h4">الدفع في الموقع الرسمي</h3><p>خطوات الدفع مش جزء من النسخة التجريبية دي، ومفيش أي مبلغ بيتحصّل هنا.</p></div>
+      <div class="step reveal"><span class="n">3</span><h3 class="h4">استلم تفاصيل التحرك</h3><p>مكان وموعد التحرك بيتبعتوا للمسافر قبل الرحلة بوقت كافي.</p></div>
     </div>
     <div class="includes reveal">
       <div class="inc"><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183l119.51-119.52a12,12,0,0,1,17,17Z"/></svg><span>الإقامة بفندق جراند أوتيل في شارع طرح البحر</span></div>
@@ -375,7 +383,7 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
       <div class="reveal">
         <div class="callout">
           <b>خصم الجروبات</b>
-          <p>في خصم إضافي للمجموعات الكبيرة بأفضل سعر. اسألنا عليه على واتساب قبل ما تحجز.</p>
+          <p>في خصم إضافي للمجموعات الكبيرة بأفضل سعر. اسأل عليه في الموقع الرسمي قبل الحجز.</p>
         </div>
         <h3 class="h4" style="margin-top:var(--s500)">مواعيد وأماكن التحرك</h3>
         <div class="pick" style="grid-template-columns:1fr; margin-top:var(--s300)">
@@ -404,20 +412,19 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
       <h2 class="h2">اللي بيتسأل كتير</h2>
     </div>
     <div class="faq-list">
-      <details><summary>إزاي أدفع وأأكد حجزي؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>العربون نص المبلغ بفودافون كاش على الرقم 01030494082، والباقي بيتحصّل أثناء الرحلة.</p></details>
+      <details><summary>إزاي أدفع وأأكد حجزي؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>الدفع والتأكيد بيتم على الموقع الرسمي، ومش جزء من النسخة التجريبية دي.</p></details>
       <details><summary>في خصم للجروبات؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>أيوه، في خصم إضافي للمجموعات الكبيرة بأفضل سعر.</p></details>
       <details><summary>لو عايز ألغي؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>لو ألغيت، فلوسك بترجعلك بنفس طريقة الدفع اللي دفعت بيها.</p></details>
-      <details><summary>بتحركوا منين؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>من القاهرة واسكندرية والمنصورة، ونقطة التجمع بالظبط بنبعتهالك على واتساب.</p></details>
+      <details><summary>بتحركوا منين؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>من القاهرة واسكندرية والمنصورة، ونقطة التجمع بالظبط بتتبعت للمسافر قبل الرحلة.</p></details>
       <details><summary>الرحلة فيها كام مقعد؟<svg class="ic" width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>كل رحلة فيها حوالي 20 مقعد.</p></details>
     </div>
   </div>
 </section>
 
 <section class="final">
-  <h2 class="h2">المقاعد محدودة، والحجز بيقفل بسرعة</h2>
-  <p>ابعتلنا عدد الأفراد ومدينة التحرك، وهنرد عليك بالسعر النهائي والمتاح.</p>
-  <a class="btn lg" href="https://wa.me/201030494082?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%8A%D9%83%20%D9%81%D9%8A%20Haidy%20Travel%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF" target="_blank" rel="noopener">احجز مكانك على واتساب</a>
-  <div class="phone">أو كلّمنا على 01030494082</div>
+  <h2 class="h2">ده تصميم تجريبي للصفحة</h2>
+  <p>الحجز والدفع بيتموا على الموقع الرسمي، ومش موجودين في النسخة دي.</p>
+  <span class="btn lg is-off" aria-disabled="true">الحجز غير متاح</span>
 </section>
 </main>
 
@@ -425,12 +432,8 @@ footer{border-top:1px solid var(--line); padding-block:var(--s600)}
   <div class="wrap">
     <div class="foot">
       <span>© Haidy Travel · رحلات من القاهرة واسكندرية والمنصورة</span>
-      <div class="links">
-        <a href="https://chat.whatsapp.com/Fs1ZfiKoRcb224cXs0ey6A" target="_blank" rel="noopener">جروب الرحلات</a>
-        <a href="https://wa.me/201030494082" target="_blank" rel="noopener">واتساب</a>
-      </div>
     </div>
-    <p class="demo-note">نسخة تجريبية للتصميم، مش الموقع الرسمي.</p>
+    <p class="demo-note">نسخة تجريبية للتصميم فقط. مفيش حجز ولا دفع على الصفحة دي، والموقع الرسمي هو haidytravel.github.io</p>
   </div>
 </footer>
 
